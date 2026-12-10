@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Create USDC-paired coins on pump.fun",
   "engines": {
-    "node": ">=18"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "scripts": {
     "check-usdc-whitelist": "node scripts/check-usdc-whitelist.mjs",

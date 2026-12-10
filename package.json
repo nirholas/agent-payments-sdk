@@ -173,7 +173,7 @@
   },
   "homepage": "https://github.com/nirholas/agent-payments-sdk#readme",
   "engines": {
-    "node": ">=20"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "dependencies": {
     "@coral-xyz/anchor": "^0.31.1",

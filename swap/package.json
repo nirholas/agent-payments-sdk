@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Runnable scripts for the pump-fun swap Agent Skill",
   "engines": {
-    "node": ">=18"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "scripts": {
     "fetch-coin": "node scripts/fetch-coin.mjs",
