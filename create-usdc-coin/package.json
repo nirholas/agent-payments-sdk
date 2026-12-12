@@ -14,10 +14,10 @@
   },
   "dependencies": {
     "@pump-fun/agent-payments-sdk": "^3.0.3",
-    "@pump-fun/pump-sdk": "^4.0.0",
-    "@solana/spl-token": "^0.4.13",
+    "@pump-fun/pump-sdk": "^4.3.1",
+    "@solana/spl-token": "^0.4.15",
     "@solana/web3.js": "^1.98.2",
-    "bn.js": "^5.2.2"
+    "bn.js": "^5.2.5"
   },
   "overrides": {
     "toml@<=5.0.0": "^5.0.1",
