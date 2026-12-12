@@ -1,0 +1,32 @@
+# Dependabot version updates
+# https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+  - package-ecosystem: "npm"
+    directories:
+      - "/"
+      - "/agent-prompts/evm/agents/claude-evm-agent"
+      - "/agent-prompts/solana/agents/solana-agent-kit-demo"
+      - "/agent-prompts/solana/agents/x402-fetch-client"
+      - "/coin-fees"
+      - "/create-coin"
+      - "/create-usdc-coin"
+      - "/swap"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
