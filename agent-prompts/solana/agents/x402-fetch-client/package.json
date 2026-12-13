@@ -9,14 +9,14 @@
   },
   "dependencies": {
     "@nirholas/agent-payments-sdk": "file:../../../..",
-    "@solana/spl-token": "^0.4.9",
+    "@solana/spl-token": "^0.4.15",
     "@solana/web3.js": "^1.98.0",
     "bs58": "^4.0.1"
   },
   "devDependencies": {
     "@types/bs58": "^4.0.4",
     "@types/node": "^22.0.0",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.15",
     "typescript": "^5.7.3",
     "bigint-buffer": "file:vendor/bigint-buffer"
   },
